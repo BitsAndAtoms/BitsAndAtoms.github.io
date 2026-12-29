@@ -1,0 +1,312 @@
+/*
+  A quiet site. Warm paper, ink, one sienna accent.
+  Serif for prose, small mono for wayfinding.
+*/
+
+:root {
+  --paper: #f6f3ec;
+  --ink: #221e18;
+  --muted: #8b8374;
+  --faint: #e8e2d4;
+  --accent: #9c4a2f;
+  --serif: Georgia, "Times New Roman", "Noto Serif", serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  flex: 1;
+}
+
+/* — links — */
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--faint);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  transition: text-decoration-color 0.2s ease;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration-color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+p {
+  margin: 0 0 1.4em;
+}
+
+::selection {
+  background: var(--faint);
+}
+
+/* — masthead — */
+
+.masthead {
+  max-width: 38rem;
+  width: 100%;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 0;
+}
+
+.masthead__name {
+  font-size: 1.3rem;
+  font-weight: normal;
+  letter-spacing: 0.005em;
+  margin: 0 0 0.35rem;
+}
+
+.masthead__name a {
+  text-decoration: none;
+}
+
+.masthead__name a:hover {
+  color: var(--accent);
+}
+
+.masthead__devanagari {
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-size: 0.85em;
+  color: var(--muted);
+}
+
+.masthead__line {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  text-transform: lowercase;
+}
+
+/* — index list (home & notes) — */
+
+.index {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+}
+
+.index li {
+  border-top: 1px solid var(--faint);
+}
+
+.index li:last-child {
+  border-bottom: 1px solid var(--faint);
+}
+
+.index a {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.85rem 0.25rem;
+  text-decoration: none;
+}
+
+.index a:hover .index__title {
+  color: var(--accent);
+}
+
+.index__num {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  min-width: 2.2em;
+  letter-spacing: 0.05em;
+}
+
+.index__title {
+  flex: 1;
+}
+
+.index__note {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* — prose — */
+
+.lede {
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.lede em {
+  font-style: italic;
+  color: var(--muted);
+}
+
+blockquote {
+  margin: 2.5rem 0 0;
+  padding: 0 0 0 1.4rem;
+  border-left: 1px solid var(--faint);
+  font-style: italic;
+}
+
+blockquote p:last-of-type {
+  margin-bottom: 0.6em;
+}
+
+blockquote cite {
+  font-style: normal;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.section-head {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: normal;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 4rem 0 1.5rem;
+}
+
+/* — work: roles — */
+
+.role {
+  margin: 0 0 2.2rem;
+}
+
+.role__org {
+  font-size: 1.05rem;
+  margin: 0 0 0.15rem;
+}
+
+.role__when {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.role__what {
+  margin: 0;
+  color: var(--ink);
+}
+
+figure {
+  margin: 2.5rem 0;
+}
+
+figure img {
+  border: 1px solid var(--faint);
+  width: 100%;
+}
+
+figcaption {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-top: 0.6rem;
+  line-height: 1.6;
+}
+
+/* — contact — */
+
+.contact-form {
+  margin: 2rem 0 0;
+  border: 1px solid var(--faint);
+  background: #fffdf8;
+}
+
+.contact-form iframe {
+  display: block;
+  width: 100%;
+  height: 560px;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .contact-form iframe {
+    height: 640px;
+  }
+}
+
+/* — colophon — */
+
+.colophon {
+  max-width: 38rem;
+  width: 100%;
+  margin: 5rem auto 0;
+  padding: 1.4rem 1.5rem 2.5rem;
+  border-top: 1px solid var(--faint);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+}
+
+.colophon a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.colophon a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.colophon__spacer {
+  flex: 1;
+}
+
+/* — small screens — */
+
+@media (max-width: 480px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .masthead {
+    padding-top: 2.5rem;
+  }
+
+  .index__note {
+    display: none;
+  }
+}
