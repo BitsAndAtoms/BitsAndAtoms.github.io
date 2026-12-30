@@ -213,7 +213,7 @@ blockquote cite {
 }
 
 .entry-list li {
-  max-width: var(--measure);
+  max-width: 44rem;
   padding: 1rem 0;
   border-top: 1px solid var(--hairline);
 }
@@ -228,8 +228,11 @@ blockquote cite {
   font-size: 0.8rem;
   letter-spacing: 0.05em;
   color: var(--muted);
-  display: block;
-  margin-bottom: 0.25rem;
+}
+
+.entry-label::after {
+  content: " — ";
+  letter-spacing: 0;
 }
 
 .caption {
