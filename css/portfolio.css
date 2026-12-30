@@ -4,7 +4,22 @@
   --muted: #75736a;
   --hairline: #e3e2da;
   --link: #1f1e1b;
+  --hover-bg: #f0efe7;
+  --image-filter: none;
   --measure: 34rem;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #111110;
+    --ink: #e9e7e1;
+    --muted: #8d8a80;
+    --hairline: #2b2a26;
+    --link: #e9e7e1;
+    --hover-bg: #1e1d1a;
+    --image-filter: brightness(0.88) contrast(0.98);
+  }
 }
 
 *,
@@ -41,7 +56,7 @@ a {
 
 a:hover,
 a:focus {
-  background-color: #f0efe7;
+  background-color: var(--hover-bg);
   text-decoration-color: var(--hairline);
 }
 
@@ -49,6 +64,7 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
+  filter: var(--image-filter);
 }
 
 p {
@@ -278,7 +294,7 @@ blockquote cite {
 .site-social a:hover,
 .site-social a:focus {
   color: var(--ink);
-  background-color: #f0efe7;
+  background-color: var(--hover-bg);
 }
 
 .site-social svg {
