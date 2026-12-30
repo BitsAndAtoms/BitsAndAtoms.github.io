@@ -95,6 +95,11 @@ h1, h2, h3 {
   color: var(--ink);
 }
 
+.site-name .name-tilde {
+  color: var(--muted);
+  font-size: 0.8em;
+}
+
 .site-nav {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
