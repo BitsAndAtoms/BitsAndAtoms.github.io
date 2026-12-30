@@ -121,6 +121,33 @@ h1, h2, h3 {
   text-underline-offset: 0.35em;
 }
 
+.site-social {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.site-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem;
+  border-radius: 6px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.site-social a:hover,
+.site-social a:focus {
+  color: var(--ink);
+  background-color: #f0efe7;
+}
+
+.site-social svg {
+  display: block;
+}
+
 /* Main */
 
 .page {
@@ -251,25 +278,8 @@ blockquote cite {
   color: var(--muted);
 }
 
-.site-footer ul {
-  list-style: none;
+.site-footer p {
   margin: 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.4rem;
-}
-
-.site-footer a {
-  color: var(--muted);
-  text-decoration: none;
-  letter-spacing: 0.03em;
-}
-
-.site-footer a:hover {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 0.3em;
 }
 
 @media (max-width: 540px) {
