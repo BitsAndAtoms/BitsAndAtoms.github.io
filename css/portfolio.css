@@ -239,26 +239,6 @@ blockquote cite {
   max-width: 34rem;
 }
 
-/* Contact */
-
-.contact-form {
-  margin: 2rem 0;
-  border: 1px solid var(--hairline);
-}
-
-.contact-form iframe {
-  display: block;
-  width: 100%;
-  height: 560px;
-  border: 0;
-}
-
-@media (max-width: 600px) {
-  .contact-form iframe {
-    height: 640px;
-  }
-}
-
 /* Footer */
 
 .site-footer {
@@ -313,9 +293,6 @@ blockquote cite {
   }
 
   .site-footer {
-    flex-direction: column;
-    justify-content: center;
     gap: 0.5rem;
-    text-align: center;
   }
 }
