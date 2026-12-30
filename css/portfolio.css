@@ -33,12 +33,16 @@ a {
   text-decoration: underline;
   text-decoration-color: var(--hairline);
   text-underline-offset: 0.18em;
-  transition: text-decoration-color 0.15s ease;
+  transition: background-color 0.15s ease;
+  border-radius: 2px;
+  padding: 0.08em 0.15em;
+  margin: -0.08em -0.15em;
 }
 
 a:hover,
 a:focus {
-  text-decoration-color: var(--ink);
+  background-color: #f0efe7;
+  text-decoration-color: var(--hairline);
 }
 
 img {
