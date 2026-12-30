@@ -3,29 +3,38 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hello — Sid Gupta</title>
-    <meta name="description" content="Say hello to Sid Gupta.">
+    <title>Contact — Siddhartha Gupta</title>
+    <meta name="description" content="Contact Siddhartha Gupta.">
     <link rel="shortcut icon" href="images/simplex.ico">
-    <link rel="stylesheet" href="css/site.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/portfolio.css">
   </head>
   <body>
-    <header class="masthead">
-      <h1 class="masthead__name"><a href="index.html">Sid <span class="masthead__devanagari" lang="hi">सिद्धार्थ</span> Gupta</a></h1>
-      <p class="masthead__line">hello</p>
+    <header class="site-header">
+      <a class="site-name" href="index.html">Sid <span lang="hi">(सिद्धार्थ)</span> Gupta</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li><a href="resume.html">Experience</a></li>
+          <li><a href="project.html">Research</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
     </header>
-
-    <main>
-      <p class="lede">I’d love to hear about the projects, teams, or problems where you think I can help.</p>
-
+    <main class="page">
+      <p>I’d love to hear about the projects, teams, or problems where you think I can help.</p>
       <div class="contact-form">
         <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdtxEpxMEYOHOwGilUHSvHhS9yBdYpg8UvHpMi-Q2YbLp48Lg/viewform?embedded=true" title="Contact form" loading="lazy"></iframe>
       </div>
     </main>
-
-    <footer class="colophon">
-      <a href="index.html">home</a>
-      <span class="colophon__spacer"></span>
-      <span>© sid gupta</span>
+    <footer class="site-footer">
+      <ul>
+        <li><a href="https://www.linkedin.com/in/sidtexastech/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/BitsAndAtoms" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?hl=en&amp;user=5bPHWm0AAAAJ" target="_blank" rel="noopener">Scholar</a></li>
+        <li><a href="https://drive.google.com/file/d/1qZ4BJmOKnejTTSMQXRUZg-JGg2ku1aVK/view?usp=sharing" target="_blank" rel="noopener">CV</a></li>
+      </ul>
     </footer>
   </body>
 </html>
