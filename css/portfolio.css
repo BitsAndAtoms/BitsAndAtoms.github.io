@@ -74,8 +74,11 @@ h1, h2, h3 {
 }
 
 .site-name {
-  font-size: 1.15rem;
-  letter-spacing: 0.01em;
+  font-family: "Fraunces", Georgia, serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.45rem;
+  letter-spacing: 0.005em;
   text-decoration: none;
   color: var(--ink);
 }
@@ -86,9 +89,10 @@ h1, h2, h3 {
 }
 
 .site-name [lang="hi"] {
-  font-family: "Noto Sans Devanagari", sans-serif;
-  font-size: 0.95em;
-  color: var(--muted);
+  font-family: "Rozha One", "Fraunces", serif;
+  font-size: 0.9em;
+  font-weight: 400;
+  color: var(--ink);
 }
 
 .site-nav {
