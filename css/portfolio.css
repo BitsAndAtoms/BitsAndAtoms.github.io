@@ -286,20 +286,6 @@ blockquote cite {
   }
 }
 
-/* Footer */
-
-.site-footer {
-  border-top: 1px solid var(--hairline);
-  padding: 1.5rem 0 3rem;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-
-.site-footer p {
-  margin: 0;
-}
-
 @media (max-width: 540px) {
   .site-header {
     flex-direction: column;
