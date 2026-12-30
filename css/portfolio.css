@@ -237,6 +237,7 @@ blockquote cite {
   border: 1px solid var(--hairline);
   width: 100%;
   max-width: 34rem;
+  mix-blend-mode: multiply;
 }
 
 /* Footer */
